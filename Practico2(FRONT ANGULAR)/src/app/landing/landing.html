@@ -1,0 +1,58 @@
+<div class="landing-container">
+
+  <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Bienvenido a <span class="highlight">pcTech</span></h1>
+      <p>Tu destino definitivo para armar la PC de alto rendimiento que siempre soñaste.</p>
+      <button class="cta-button" routerLink="/catalogo">Ver Catálogo Completo</button>
+      <br>
+    </div>
+  </section>
+
+  <section class="best-sellers">
+    <h2>Nuestros Productos Más Vendidos</h2>
+
+    <div class="products-grid">
+      @for (producto of listaProductos().slice(0, 3); track producto.id) {
+        <article class="product-card">
+          <div class="card-image-wrapper">
+            <img [src]="producto.imagenUrl" [alt]="producto.nombre">
+            <span class="category-badge">Top Ventas</span>
+          </div>
+          <div class="card-body">
+            <h3>{{ producto.nombre }}</h3>
+            <p class="description">{{ producto.descripcion }}</p>
+            <div class="card-footer">
+              <span class="price">MXN$ {{ producto.precio }}</span>
+            </div>
+          </div>
+        </article>
+      } @empty {
+        <div class="empty-state">
+          <p>Cargando los mejores componentes...</p>
+        </div>
+      }
+    </div>
+  </section>
+  <br>
+
+  <section class="company-info">
+    <h2>¿Por qué elegir pcTech?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>Rendimiento Extremo</h3>
+        <p>Solo trabajamos con las mejores marcas para garantizar FPS altos y temperaturas bajas.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Garantía Total</h3>
+        <p>Todos nuestros componentes cuentan con garantía directa y soporte técnico especializado.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Envíos Rápidos</h3>
+        <p>Recibe tus piezas en tiempo récord para que no dejes de jugar ni un segundo.</p>
+      </div>
+    </div>
+  </section>
+
+
+</div>

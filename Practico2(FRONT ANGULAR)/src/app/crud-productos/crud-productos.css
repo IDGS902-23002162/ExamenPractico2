@@ -1,0 +1,183 @@
+.crud-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.crud-container h1 {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2.2rem;
+}
+
+.form-section, .inventory-section {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #00e5ff;
+  padding-left: 10px;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-row-double {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.form-row-double .form-group {
+  flex: 1;
+}
+
+label {
+  font-size: 0.9rem;
+  color: #aaa;
+  font-weight: 600;
+}
+
+input[type="text"], select, textarea {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #0d0d0d;
+  border: 1px solid #444;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #00e5ff;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-save {
+  background-color: #00e5ff;
+  color: #000;
+}
+
+.btn-save:hover:not(:disabled) {
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-save:disabled {
+  background-color: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.btn-cancel {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.btn-cancel:hover {
+  background-color: #444;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-table th, .admin-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.admin-table th {
+  background-color: #0d0d0d;
+  color: #aaa;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.admin-table tr:hover td {
+  background-color: #222;
+}
+
+.table-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #444;
+}
+
+.table-badge {
+  background-color: #0d0d0d;
+  color: #00e5ff;
+  border: 1px solid #00e5ff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.table-price {
+  color: #fff;
+  font-weight: bold;
+}
+
+.table-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-action {
+  background: #0d0d0d;
+  border: 1px solid #333;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-edit:hover { border-color: #00e5ff; background-color: rgba(0, 229, 255, 0.1); }
+.btn-delete:hover { border-color: #ff3333; background-color: rgba(255, 51, 51, 0.1); }
+
+.table-empty {
+  text-align: center;
+  color: #666;
+  padding: 3rem !important;
+  font-style: italic;
+}

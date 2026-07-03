@@ -1,0 +1,53 @@
+<div class="catalog-container">
+
+  <section class="filter-bar">
+    <div class="search-wrapper">
+      <input
+        type="text"
+        placeholder="Buscar por nombre..."
+        (input)="onSearchChange($event)"
+        class="search-input">
+    </div>
+
+    <div class="category-toggle-group">
+      <button
+        (click)="filtrarPorCategoria('Grafica')"
+        [class.active]="categoriaSeleccionada() === 'Grafica'">
+        Graficas
+      </button>
+      <button
+        (click)="filtrarPorCategoria('Procesador')"
+        [class.active]="categoriaSeleccionada() === 'Procesador'">
+        Procesadores
+      </button>
+      <button
+        (click)="filtrarPorCategoria('Ram')"
+        [class.active]="categoriaSeleccionada() === 'Ram'">
+        Memorias Ram
+      </button>
+    </div>
+  </section>
+
+  <section class="products-grid">
+    @for (producto of productosFiltrados(); track producto.id) {
+      <article class="product-card">
+        <div class="card-image-wrapper">
+          <img [src]="producto.imagenUrl" [alt]="producto.nombre">
+          <span class="category-badge">{{ producto.categoria }}</span>
+        </div>
+        <div class="card-body">
+          <h3>{{ producto.nombre }}</h3>
+          <p class="description">{{ producto.descripcion }}</p>
+          <div class="card-footer">
+            <span class="price">MXN$ {{ producto.precio }}</span>
+          </div>
+        </div>
+      </article>
+    } @empty {
+      <div class="empty-state">
+        <p>No hay productos disponibles que coincidan con tu criterio.</p>
+      </div>
+    }
+  </section>
+
+</div>
